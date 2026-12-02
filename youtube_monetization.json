@@ -1,21 +1,19 @@
 {
-  "last_updated": "2026-11-30 19:46:34 UTC",
-  "period_start": "2026-10-31",
-  "period_end": "2026-11-29",
-  "total_revenue": 208.28,
-  "cpm": 10.96,
-  "monetized_playbacks": 16435,
-  "ad_impressions": 31217,
-  "total_views": 70134,
-  "rpm": 2.97,
-  "revenue_change": 321.3,
-  "rpm_change": 10.8,
-  "cpm_change": 9.9,
-  "playbacks_change": 342.6,
+  "last_updated": "2026-12-02 03:42:30 UTC",
+  "period_start": "2026-11-02",
+  "period_end": "2026-12-01",
+  "total_revenue": 217.64,
+  "cpm": 11.11,
+  "monetized_playbacks": 16828,
+  "ad_impressions": 32137,
+  "total_views": 71751,
+  "rpm": 3.03,
+  "revenue_change": 376.2,
+  "rpm_change": 13.9,
+  "cpm_change": 8.1,
+  "playbacks_change": 392.8,
   "revenue_chart": {
     "labels": [
-      "Oct 31",
-      "Nov 01",
       "Nov 02",
       "Nov 03",
       "Nov 04",
@@ -41,11 +39,11 @@
       "Nov 24",
       "Nov 25",
       "Nov 26",
-      "Nov 27"
+      "Nov 27",
+      "Nov 28",
+      "Nov 29"
     ],
     "values": [
-      1.55,
-      1.65,
       1.35,
       1.16,
       2.23,
@@ -71,41 +69,43 @@
       9.27,
       6.62,
       3.7,
-      8.41
+      8.41,
+      8.66,
+      3.9
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 75.19,
-      "views": 17248,
+      "revenue": 75.9,
+      "views": 17477,
       "video_id": "ZDMf0apdTXw"
     },
     {
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "revenue": 24.83,
-      "views": 14571,
+      "revenue": 25.03,
+      "views": 14732,
       "video_id": "kuN7OPls0W0"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 22.88,
-      "views": 7457,
+      "revenue": 23.38,
+      "views": 7716,
       "video_id": "-YIabHNhRkg"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 16.96,
-      "views": 4764,
+      "revenue": 17.86,
+      "views": 4847,
       "video_id": "JV4nTSKaWgY"
     },
     {
       "title": "Xiegu G7250 Unboxing: Gimmick or Game Changer? 100w, Remote Head?",
-      "revenue": 13.94,
-      "views": 4965,
+      "revenue": 14.53,
+      "views": 5005,
       "video_id": "o3IvIljMYcA"
     }
   ],
-  "projected_monthly_revenue": 208.28
+  "projected_monthly_revenue": 217.64
 }
