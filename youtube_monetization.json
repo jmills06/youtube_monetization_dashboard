@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-05 15:58:02 UTC",
-  "period_start": "2026-11-05",
-  "period_end": "2026-12-04",
-  "total_revenue": 223.26,
-  "cpm": 11.17,
-  "monetized_playbacks": 17060,
-  "ad_impressions": 32618,
-  "total_views": 72961,
-  "rpm": 3.06,
-  "revenue_change": 396.3,
-  "rpm_change": 14.6,
-  "cpm_change": 3.1,
-  "playbacks_change": 410.0,
+  "last_updated": "2026-12-06 15:59:35 UTC",
+  "period_start": "2026-11-06",
+  "period_end": "2026-12-05",
+  "total_revenue": 226.92,
+  "cpm": 11.32,
+  "monetized_playbacks": 16955,
+  "ad_impressions": 32634,
+  "total_views": 72972,
+  "rpm": 3.11,
+  "revenue_change": 340.6,
+  "rpm_change": 18.3,
+  "cpm_change": 8.7,
+  "playbacks_change": 325.7,
   "revenue_chart": {
     "labels": [
-      "Nov 05",
       "Nov 06",
       "Nov 07",
       "Nov 08",
@@ -41,10 +40,10 @@
       "Nov 29",
       "Nov 30",
       "Dec 01",
-      "Dec 02"
+      "Dec 02",
+      "Dec 03"
     ],
     "values": [
-      9.52,
       8.03,
       5.95,
       17.76,
@@ -71,41 +70,42 @@
       3.9,
       3.45,
       2.83,
-      4.08
+      4.08,
+      13.18
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 76.57,
-      "views": 17755,
+      "revenue": 76.66,
+      "views": 17799,
       "video_id": "ZDMf0apdTXw"
     },
     {
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "revenue": 25.21,
-      "views": 14913,
+      "revenue": 25.28,
+      "views": 14982,
       "video_id": "kuN7OPls0W0"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 24.33,
-      "views": 8157,
+      "revenue": 24.41,
+      "views": 8241,
       "video_id": "-YIabHNhRkg"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 18.81,
-      "views": 4964,
+      "revenue": 18.99,
+      "views": 5015,
       "video_id": "JV4nTSKaWgY"
     },
     {
-      "title": "Xiegu G7250 Unboxing: Gimmick or Game Changer? 100w, Remote Head?",
-      "revenue": 14.04,
-      "views": 4969,
-      "video_id": "o3IvIljMYcA"
+      "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
+      "revenue": 11.32,
+      "views": 2314,
+      "video_id": "zPF5xul_Tyc"
     }
   ],
-  "projected_monthly_revenue": 223.26
+  "projected_monthly_revenue": 226.92
 }
