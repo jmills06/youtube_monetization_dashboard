@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-07 20:17:41 UTC",
-  "period_start": "2026-11-07",
-  "period_end": "2026-12-06",
-  "total_revenue": 227.01,
-  "cpm": 11.45,
-  "monetized_playbacks": 16827,
-  "ad_impressions": 32309,
-  "total_views": 72588,
-  "rpm": 3.13,
-  "revenue_change": 298.7,
-  "rpm_change": 19.0,
-  "cpm_change": 13.4,
-  "playbacks_change": 278.2,
+  "last_updated": "2026-12-08 19:09:18 UTC",
+  "period_start": "2026-11-08",
+  "period_end": "2026-12-07",
+  "total_revenue": 221.06,
+  "cpm": 11.62,
+  "monetized_playbacks": 16322,
+  "ad_impressions": 31024,
+  "total_views": 69159,
+  "rpm": 3.2,
+  "revenue_change": 282.8,
+  "rpm_change": 32.6,
+  "cpm_change": 21.3,
+  "playbacks_change": 246.8,
   "revenue_chart": {
     "labels": [
-      "Nov 07",
       "Nov 08",
       "Nov 09",
       "Nov 10",
@@ -45,7 +44,6 @@
       "Dec 05"
     ],
     "values": [
-      5.95,
       17.76,
       7.01,
       4.24,
@@ -87,19 +85,19 @@
     {
       "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
       "revenue": 25.66,
-      "views": 15111,
+      "views": 15110,
       "video_id": "kuN7OPls0W0"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
       "revenue": 24.66,
-      "views": 8402,
+      "views": 8401,
       "video_id": "-YIabHNhRkg"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 16.09,
-      "views": 3927,
+      "revenue": 12.27,
+      "views": 2377,
       "video_id": "JV4nTSKaWgY"
     },
     {
@@ -109,5 +107,5 @@
       "video_id": "zPF5xul_Tyc"
     }
   ],
-  "projected_monthly_revenue": 227.01
+  "projected_monthly_revenue": 221.06
 }
