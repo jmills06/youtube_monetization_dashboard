@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-08 19:09:18 UTC",
-  "period_start": "2026-11-08",
-  "period_end": "2026-12-07",
-  "total_revenue": 221.06,
-  "cpm": 11.62,
-  "monetized_playbacks": 16322,
-  "ad_impressions": 31024,
-  "total_views": 69159,
-  "rpm": 3.2,
-  "revenue_change": 282.8,
-  "rpm_change": 32.6,
-  "cpm_change": 21.3,
-  "playbacks_change": 246.8,
+  "last_updated": "2026-12-09 21:51:18 UTC",
+  "period_start": "2026-11-09",
+  "period_end": "2026-12-08",
+  "total_revenue": 207.85,
+  "cpm": 11.87,
+  "monetized_playbacks": 14546,
+  "ad_impressions": 28481,
+  "total_views": 60854,
+  "rpm": 3.42,
+  "revenue_change": 179.4,
+  "rpm_change": 54.6,
+  "cpm_change": 26.0,
+  "playbacks_change": 114.2,
   "revenue_chart": {
     "labels": [
-      "Nov 08",
       "Nov 09",
       "Nov 10",
       "Nov 11",
@@ -41,10 +40,11 @@
       "Dec 02",
       "Dec 03",
       "Dec 04",
-      "Dec 05"
+      "Dec 05",
+      "Dec 06",
+      "Dec 07"
     ],
     "values": [
-      17.76,
       7.01,
       4.24,
       2.23,
@@ -71,41 +71,43 @@
       4.08,
       13.18,
       5.0,
-      3.12
+      3.12,
+      2.31,
+      2.24
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 76.79,
-      "views": 17885,
+      "revenue": 76.95,
+      "views": 17957,
       "video_id": "ZDMf0apdTXw"
     },
     {
-      "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
-      "revenue": 25.66,
-      "views": 15110,
-      "video_id": "kuN7OPls0W0"
-    },
-    {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 24.66,
-      "views": 8401,
+      "revenue": 25.08,
+      "views": 8625,
       "video_id": "-YIabHNhRkg"
     },
     {
-      "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 12.27,
-      "views": 2377,
-      "video_id": "JV4nTSKaWgY"
+      "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
+      "revenue": 12.18,
+      "views": 6296,
+      "video_id": "kuN7OPls0W0"
     },
     {
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "revenue": 11.49,
-      "views": 2375,
+      "revenue": 11.55,
+      "views": 2407,
       "video_id": "zPF5xul_Tyc"
+    },
+    {
+      "title": "System Online: Networking the Xiegu G7250 with WFView and HDSDR in Firmware 1.0.1",
+      "revenue": 11.4,
+      "views": 4175,
+      "video_id": "bdy9Dgqr4Uw"
     }
   ],
-  "projected_monthly_revenue": 221.06
+  "projected_monthly_revenue": 207.85
 }
