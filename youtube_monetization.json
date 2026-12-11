@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-10 23:37:22 UTC",
-  "period_start": "2026-11-10",
-  "period_end": "2026-12-09",
-  "total_revenue": 205.4,
-  "cpm": 11.98,
-  "monetized_playbacks": 14121,
-  "ad_impressions": 27771,
-  "total_views": 58675,
-  "rpm": 3.5,
-  "revenue_change": 155.6,
-  "rpm_change": 59.8,
-  "cpm_change": 27.5,
-  "playbacks_change": 88.8,
+  "last_updated": "2026-12-11 23:58:22 UTC",
+  "period_start": "2026-11-11",
+  "period_end": "2026-12-10",
+  "total_revenue": 203.85,
+  "cpm": 11.97,
+  "monetized_playbacks": 13987,
+  "ad_impressions": 27542,
+  "total_views": 58380,
+  "rpm": 3.49,
+  "revenue_change": 144.0,
+  "rpm_change": 57.1,
+  "cpm_change": 26.6,
+  "playbacks_change": 80.1,
   "revenue_chart": {
     "labels": [
-      "Nov 10",
       "Nov 11",
       "Nov 12",
       "Nov 13",
@@ -42,23 +41,23 @@
       "Dec 05",
       "Dec 06",
       "Dec 07",
-      "Dec 08"
+      "Dec 08",
+      "Dec 09"
     ],
     "values": [
-      4.24,
-      2.23,
-      2.44,
+      2.24,
+      2.46,
       7.35,
-      3.15,
-      3.12,
+      3.17,
+      3.13,
       1.53,
       2.82,
       2.26,
-      2.97,
-      27.35,
-      24.8,
-      22.82,
-      16.98,
+      2.96,
+      27.3,
+      24.79,
+      22.79,
+      17.04,
       9.24,
       6.61,
       3.68,
@@ -73,41 +72,42 @@
       3.12,
       2.31,
       2.24,
-      4.5
+      4.5,
+      2.67
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 77.01,
-      "views": 17991,
+      "revenue": 77.14,
+      "views": 18016,
       "video_id": "ZDMf0apdTXw"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 25.16,
-      "views": 8692,
+      "revenue": 25.19,
+      "views": 8763,
       "video_id": "-YIabHNhRkg"
     },
     {
-      "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "revenue": 11.66,
-      "views": 2414,
-      "video_id": "zPF5xul_Tyc"
-    },
-    {
       "title": "System Online: Networking the Xiegu G7250 with WFView and HDSDR in Firmware 1.0.1",
-      "revenue": 11.53,
-      "views": 4237,
+      "revenue": 11.77,
+      "views": 4296,
       "video_id": "bdy9Dgqr4Uw"
     },
     {
+      "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
+      "revenue": 11.67,
+      "views": 2427,
+      "video_id": "zPF5xul_Tyc"
+    },
+    {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 11.32,
-      "views": 1966,
+      "revenue": 11.6,
+      "views": 1996,
       "video_id": "810NZu3qTNA"
     }
   ],
-  "projected_monthly_revenue": 205.4
+  "projected_monthly_revenue": 203.85
 }
