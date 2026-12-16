@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-15 02:55:28 UTC",
-  "period_start": "2026-11-15",
-  "period_end": "2026-12-14",
-  "total_revenue": 197.39,
-  "cpm": 11.97,
-  "monetized_playbacks": 13599,
-  "ad_impressions": 26658,
-  "total_views": 56401,
+  "last_updated": "2026-12-16 02:41:09 UTC",
+  "period_start": "2026-11-16",
+  "period_end": "2026-12-15",
+  "total_revenue": 196.33,
+  "cpm": 11.95,
+  "monetized_playbacks": 13520,
+  "ad_impressions": 26537,
+  "total_views": 56171,
   "rpm": 3.5,
-  "revenue_change": 110.0,
-  "rpm_change": 55.4,
-  "cpm_change": 25.0,
-  "playbacks_change": 59.1,
+  "revenue_change": 105.5,
+  "rpm_change": 55.3,
+  "cpm_change": 24.7,
+  "playbacks_change": 55.3,
   "revenue_chart": {
     "labels": [
-      "Nov 15",
       "Nov 16",
       "Nov 17",
       "Nov 18",
@@ -41,10 +40,10 @@
       "Dec 09",
       "Dec 10",
       "Dec 11",
-      "Dec 12"
+      "Dec 12",
+      "Dec 13"
     ],
     "values": [
-      3.13,
       1.53,
       2.82,
       2.26,
@@ -71,41 +70,42 @@
       2.67,
       3.75,
       2.84,
-      2.17
+      2.17,
+      2.06
     ]
   },
   "ad_type_breakdown": {},
   "top_earning_videos": [
     {
       "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "revenue": 77.22,
-      "views": 18074,
+      "revenue": 77.24,
+      "views": 18092,
       "video_id": "ZDMf0apdTXw"
     },
     {
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "revenue": 25.67,
-      "views": 9021,
+      "revenue": 25.78,
+      "views": 9077,
       "video_id": "-YIabHNhRkg"
     },
     {
       "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
-      "revenue": 12.13,
-      "views": 2106,
+      "revenue": 12.23,
+      "views": 2126,
       "video_id": "810NZu3qTNA"
     },
     {
       "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
-      "revenue": 11.76,
-      "views": 2462,
+      "revenue": 11.88,
+      "views": 2484,
       "video_id": "zPF5xul_Tyc"
     },
     {
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "revenue": 8.93,
-      "views": 1290,
+      "revenue": 9.14,
+      "views": 1302,
       "video_id": "JV4nTSKaWgY"
     }
   ],
-  "projected_monthly_revenue": 197.39
+  "projected_monthly_revenue": 196.33
 }
